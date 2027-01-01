@@ -1,0 +1,16 @@
+{
+	"name": "devadfcheronproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8d2dd3a1-56d4-4528-bb7a-30e6f52e9095",
+		"tenantId": "6a361041-4689-4663-b83b-2cb930dc96f9"
+	}
+}
